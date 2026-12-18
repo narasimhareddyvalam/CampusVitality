@@ -33,9 +33,7 @@ import { Elements } from "@stripe/react-stripe-js";
 import { loadStripe } from "@stripe/stripe-js";
 import PaymentFailed from "./pages/PaymentFailed";
 
-const stripePromise = loadStripe(
-  "pk_test_51QPxa2L1athdecW2ejeQuZe103b8wnu5jkIe9Zgxs5zeR2mvwsyPb7ueGOTt5c639MCOarK50sGp15edVXRDE9J4004UzDUACx"
-); // Replace with your Stripe publishable key
+const stripePromise = loadStripe(process.env.REACT_APP_STRIPE_PUBLISHABLE_KEY);
 
 const App = () => {
   return (

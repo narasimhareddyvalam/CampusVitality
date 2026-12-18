@@ -35,7 +35,7 @@ exports.sendVerificationEmail = async (req, res) => {
     // Send email
     const verificationUrl = `${process.env.FRONTEND_URL}/verify-email/${token}`;
     const mailOptions = {
-      from: process.env.EMAIL_USERNAME,
+      from: process.env.SMTP_USER,
       to: user.email,
       subject: "Email Verification",
       text: `Please verify your email by clicking the link: ${verificationUrl}`,

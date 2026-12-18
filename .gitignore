@@ -1,0 +1,7 @@
+# Secrets: keep real keys in .env files, which are never committed
+.env
+.env.*
+!.env.example
+
+node_modules/
+.DS_Store

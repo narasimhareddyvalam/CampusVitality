@@ -68,8 +68,7 @@ exports.createPaymentIntent = async (req, res) => {
     });
 
     res.status(200).json({
-      clientSecret:
-        "sk_test_51QPxa2L1athdecW2ekuyktRC5q0y4KJa6Sspn0QPURjvA15RFIzg6adVlJfncWM0tyWRI68pYQ48boNWIkuQDifO006D6VfiFU",
+      clientSecret: paymentIntent.client_secret,
     });
   } catch (error) {
     console.error("Error creating payment intent:", error.message);

@@ -13,7 +13,7 @@ Getting into the frontend, Open the working directory use npm install or npm upd
 
 Now start the react application, through npm start in a new terminal.
 
-Write .env file and include : PORT MONGO_URI NODE_ENV STRIPE_SECRET_KEY FRONTEND_URL= STRIPE_WEBHOOK_SECRET SMTP_USER SMTP_PASS JWT_SECRET
+Copy `Backend/.env.example` to `Backend/.env` and fill in your own values (MongoDB, JWT secret, Stripe, email). In the frontend, copy `frontend/.env.example` to `frontend/.env` and add your Stripe publishable key. The `.env` files are git-ignored, so your keys stay on your machine.
 
 Frontend: React.js, Tailwind CSS, Material UI, JavaScript.
 
